@@ -14,6 +14,7 @@
 
 **Activity:**<br>
 Today I helped my classmates, with their problems gave advices and completed a major junk of preparation.
+
 **Daily Goal**<br>
 Document Scope of Competency number 1 of m169 in accordance with Modulbaukasten guidelines.
 
