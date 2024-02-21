@@ -9,3 +9,5 @@
 |     Theory: How are services packages in containers            |     Can define how services are packages into containers.                                                                                      |
 |     Theory: What is the basic container enviornment            |     Can define how the basic container environment looks like                                                                                  |
 |     Document: Document the 1. Goal of Modulbaukasten   M169    |     --                                                                                                                                         |
+
+## Daily Log 20.02.2024
