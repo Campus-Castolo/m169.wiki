@@ -27,7 +27,7 @@ So, in simple terms:
 - **Monolithic**: One big LEGO castle where all pieces are stuck together.
 - **Microservices**: Many smaller LEGO sets, each representing a specific part, and they can work together to build something big.
 
-![Alt text](architecture.png)
+![image](https://github.com/Campus-Castolo/m169/assets/125958687/d622a242-a56c-494e-85ac-330707d44989)
 
 ## 2. Recognizes the key advantages and disadvantages of different architectures and demonstrates their impact on a service level (e.g., microservices architecture).
 
