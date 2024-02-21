@@ -1,0 +1,1 @@
+# [Week 1](https://github.com/Campus-Castolo/m169/wiki/Week-1:-Weeky-Goals---Daily-Logs)
