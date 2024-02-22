@@ -1,6 +1,4 @@
 # Microservice
-Here I will explain what a microservice is.
-
 ## Definition Microservice
 A microservice is a service that has been packages into a container, those services are often used to provide a platform for an application. Good examples for microservices are Monitoring Software, DBMS Software and Serving Software like Apache or unicorn. 
 
@@ -15,5 +13,6 @@ Utilizing microservices offers numerous advantages, providing a considerable deg
 
 The drawbacks associated with microservices vary based on the scale of delivery, product, or business capability. However, there is a consistent challenge of increased complexity and a higher skill ceiling when it comes to managing and monitoring multiple microservices. Data management becomes more intricate as the delivery grows, and tests become more extensive. Additionally, security risks are heightened, as many microservices exhibit vulnerabilities in terms of security. Costs may also escalate due to the necessity for additional software for effective monitoring, management, and the overall lifecycle process of microservices, which is inherently expensive.
 
+---
+
 # Monolithic Service
-Here I will explain what a monolithic service is.
