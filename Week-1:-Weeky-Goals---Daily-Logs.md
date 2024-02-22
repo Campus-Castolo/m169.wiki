@@ -38,6 +38,7 @@ See Daily Results
 ## Daily Log 22.02.2024
 
 **Activity:**<br>
+
 |     Theory: What are microservices                             |     Define what microservices are and what the benefits and drawbacks are   of using microservices.                                            |     ✅         |        22.02.2024  |
 |     Theory: What is a monolithic service                       |     Define what a monolithic service is and what the benefits and drawbacks   of using it are.                                                 |     ✅         |         22.02.2024 |
 
