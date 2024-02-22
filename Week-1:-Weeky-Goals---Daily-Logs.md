@@ -50,7 +50,7 @@ See Daily Results
 2. Define what a monolithic service is and what the benefits and drawbacks of using it are.
 
 **Daily Results:**<br>
-See Wiki Theory [Theory Wiki]()
+See Wiki Theory [Theory Wiki](https://github.com/Campus-Castolo/m169/wiki/Theory)
 
 **Problems and Hiccups:**<br>
 experienced no problem or hiccups
