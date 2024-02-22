@@ -32,7 +32,7 @@ Utilizing a monolithic architecture can present challenges such as limited scala
 ## How are services packages as containers
 How are services packages as containers. How can I make a container myself. I will answer this here.
 
-Before you can create a container yourself you'll need to understand how a container is built up.
+Before you can create a container, yourself you'll need to understand how a container is built up.
 A container is built up of each dependency of your service/application, meaning runtime environment, libraries and configuration files. This containerization process provides a consistent and isolated environment for the application to run, irrespective of the underlying architecture.
 
-Now you begin with creating a docker file; a docker file is written in yaml a language used for configuration files.
+Now you begin with creating a docker file; a docker file is written in yaml a language used for configuration files. In this files there are the underlying instructions for building a docker image. The Docker File includes information such as the base image, application code, dependencies, environment variables and any other configuration needed for the application.
