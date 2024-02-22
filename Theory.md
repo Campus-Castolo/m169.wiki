@@ -25,3 +25,14 @@ With less complexity comes the benefit of simplicity; monolithic architecture is
 
 ## Drawback of utilizing Monolithic architecture
 Utilizing a monolithic architecture can present challenges such as limited scalability, making it cumbersome to scale specific components independently; difficulties in maintenance and updates, requiring the redeployment of the entire monolith and causing potential disruptions; dependencies on a single technology stack, hindering the adoption of new technologies and making upgrades complex; development bottlenecks arising from the need for multiple teams to coordinate efforts on different parts of the application; limited deployment flexibility as monolithic applications are deployed as a single unit, posing challenges for organizations adopting continuous integration/continuous deployment practices; the risk of single points of failure due to tight coupling between functionalities, making the system less resilient; resource utilization inefficiencies, with the entire monolith requiring allocation of resources even if only a small part requires intensive processing; onboarding challenges for new developers due to the complexity of understanding the entire architecture and component interactions; limited technology diversity, restricting the use of different technologies within the system; and reduced agility in adapting quickly to changes in business requirements, as adding or modifying features may demand more time and effort compared to modular architectures.
+
+---
+
+# Services packages as containers
+## How are services packages as containers
+How are services packages as containers. How can I make a container myself. I will answer this here.
+
+Before you can create a container yourself you'll need to understand how a container is built up.
+A container is built up of each dependency of your service/application, meaning runtime environment, libraries and configuration files. This containerization process provides a consistent and isolated environment for the application to run, irrespective of the underlying architecture.
+
+Now you begin with creating a docker file; a docker file is written in yaml a language used for configuration files.
