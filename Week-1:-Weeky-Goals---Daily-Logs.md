@@ -15,7 +15,8 @@
 
 **Activity:**<br>
 Today I helped my classmates, with their problems gave advices and completed a major junk of preparation.
-
+|     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
+|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------|
 |     Document: Document the 1. Goal of Modulbaukasten   M169    |     --                                                                                                                                         |     ✅         |         20.02.2024 |
 
 
@@ -38,7 +39,8 @@ See Daily Results
 ## Daily Log 22.02.2024
 
 **Activity:**<br>
-
+|     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
+|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------|
 |     Theory: What are microservices                             |     Define what microservices are and what the benefits and drawbacks are   of using microservices.                                            |     ✅         |        22.02.2024  |
 |     Theory: What is a monolithic service                       |     Define what a monolithic service is and what the benefits and drawbacks   of using it are.                                                 |     ✅         |         22.02.2024 |
 
