@@ -46,12 +46,21 @@ See Daily Results
 
 **Daily Goal:**<br>
 
+1. Define what microservices are and what the benefits and drawbacks are of using microservices.
+2. Define what a monolithic service is and what the benefits and drawbacks of using it are.
+
 **Daily Results:**<br>
+See Wiki Theory [Theory Wiki]()
 
 **Problems and Hiccups:**<br>
+experienced no problem or hiccups
 
 **Resources:**<br>
+Used Wikipedia, Dockerhub and lucid chart
 
 **Evidence of comprehension:**<br>
+See Daily Results
 
+**Open Questions:**<br>
+none
 
