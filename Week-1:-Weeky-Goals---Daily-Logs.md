@@ -49,6 +49,7 @@ See Daily Results
 
 1. Define what microservices are and what the benefits and drawbacks are of using microservices.
 2. Define what a monolithic service is and what the benefits and drawbacks of using it are.
+3. Define/ Explain how services are packages in containers
 
 **Daily Results:**<br>
 See Wiki Theory [Theory Wiki](https://github.com/Campus-Castolo/m169/wiki/Theory)
@@ -64,4 +65,13 @@ See Daily Results
 
 **Open Questions:**<br>
 none
+
+**Have I achieved my weekly goals?**
+No I Have not, I will document the following goals next week:
+
+|     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
+|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------|
+|     Theory: Difference Sync and Async                          |     Define Async and Sync so that in the end I can teach and explain to   someone what Async and Sync is and how they differ from eachother    |     🏗️         |                    |
+|     Theory: What is the basic container enviornment            |     Can define how the basic container environment looks like                                                                                  |     🏗️         |                    |
+
 
