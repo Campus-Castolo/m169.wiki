@@ -40,3 +40,5 @@ Now you begin with creating a docker file; a docker file is written in yaml a la
 You then build the docker image, this is done by using the docker engine to build the Docker File. The build process involves pulling all necessary dependencies (base images etc.).
 
 The built docker image then gets pushed to a docker registry. A docker registry is a centralized platform/repository for storing and managing docker images.
+
+You can then use these docker images as all-in-one services or based on the type of application you've written as a microservice.
