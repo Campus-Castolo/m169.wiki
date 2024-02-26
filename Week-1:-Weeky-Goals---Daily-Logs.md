@@ -66,7 +66,7 @@ See Daily Results
 **Open Questions:**<br>
 none
 
-**Have I achieved my weekly goals?**
+**Have I achieved my weekly goals?**<br>
 No I Have not, I will document the following goals next week:
 
 |     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
