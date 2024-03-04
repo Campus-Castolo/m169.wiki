@@ -46,7 +46,7 @@ See Daily Results
 **Daily Goal:**<br>
 Document Theory based on given Task 20 & 25
 
-**[Daily Results]()**<br>
+**[Daily Results](https://github.com/Campus-Castolo/m169/wiki/Theory#infrastructure-automation)**<br>
 
 
 **Problems and Hiccups:**<br>
