@@ -22,7 +22,7 @@
 **Daily Goal:**<br>
 Document the theory between `difference sync and async`
 
-**[Daily Results]()**<br>
+**[Daily Results](https://github.com/Campus-Castolo/m169/wiki/Theory#sync-and-async)**<br>
 
 **Problems and Hiccups:**<br>
 No Problems or Hiccups all went smoothly.
