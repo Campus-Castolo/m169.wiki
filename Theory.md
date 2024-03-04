@@ -88,8 +88,13 @@ Here you can just setup some metrics you want to monitor like traffic, RAM usage
 ### CI/CD
 CI/CD stands for Continuous Integration/Continuous Deployment meaning that when new versions of one of your used applications you used for your infrastructure comes out it automatically pulls the new image from the designated container registry (Docker Hub, GCR) and deploys it onto your platform.
 
+![image](https://github.com/Campus-Castolo/m169/assets/125958687/786e167c-2623-463a-b14b-e89a5c3ceca0)
+
+
 ### Version Control
 Version Control can be achieved by using a Git Version Control. You can use GitLab or GitHub (one of the most prominent) or alternatively you can use Bitbucket or Liquibase. I'd highly recommend GitHub because it makes CI/CD more intuitive since it has prefabricated workflows for AWS and Azure. Version Controlling code can be beneficial because if you made a mistake and accidentally pushed it to a repository you can go back and revert the change.
+
+![image](https://github.com/Campus-Castolo/m169/assets/125958687/9fdf6e7b-5644-44e9-bbc8-1870256ae802)
 
 ---
 
@@ -102,9 +107,12 @@ Firewalls and Reverse Proxys are staple in securing your internet traffic and in
 ### Firewall
 A Firewall is software or hardware that checks packets for malicious contents. Initially, firewalls could only check up to OSI-layer 4, meaning that they could only operate on the transport layer. However, with next-gen firewalls (NGFWs), firewalls can operate in layers 3, 4, 5, 6, and 7. This means that NGFWs can operate on five layers in parallel, depending on the physical resources available. Additionally, a firewall is not only software; it is also a physical network device that you can place between the WAN and LAN to monitor and regulate internet traffic.
 
+![image](https://github.com/Campus-Castolo/m169/assets/125958687/0d1c32a0-dca0-46ce-b92b-2a9b9546d14c)
+
 ### Reverse Proxy
 A Reverse Proxy acts as an intermediary. It directs traffic from source Any/0 to a specific address inside a protected network. For example, if you have a Web Server in a DMZ and you want it to access a DB Server inside a private subnet that is not directly accessible from the outside, you place a reverse proxy between them (logically speaking). Configure the reverse proxy to point to the destination address 192.168.0.0/32:[Port].
 
+![image](https://github.com/Campus-Castolo/m169/assets/125958687/bedab34d-b17a-4609-bd2f-a706591f40b2)
 
 ## User & Rights Management
 User and rights management often done through a centralized IAM system like AWS IAM or AD DS. Used for restricting access to certain files, directories and physical locations.
@@ -219,6 +227,9 @@ Single Sign-On (SSO) emerges as a user-friendly solution, streamlining the authe
 
 ### Multi-Factor Authentication (MFA)
 Multi-Factor Authentication (MFA) stands as a stalwart in modern security practices, adding an extra layer of defense by requiring users to provide multiple forms of identification. This dynamic approach significantly fortifies the security posture, making it exponentially more challenging for malicious actors to gain unauthorized access. MFA often combines knowledge factors (like passwords) with possession factors (such as a token or mobile device) or inherence factors (biometrics). This layered approach aligns with the principle of defense in depth, mitigating the risk of compromised credentials and providing organizations with a robust mechanism to safeguard sensitive information.
+
+![image](https://github.com/Campus-Castolo/m169/assets/125958687/f0c3b254-6232-489c-b828-21bcb8b4b903)
+
 
 ### Biometric Authentication
 Biometric authentication leverages the uniqueness of physical or behavioral traits for user identification. By relying on attributes like fingerprints, facial features, or iris patterns, this method adds a level of security rooted in the individual's biological characteristics. The non-replicability of biometric data enhances the reliability of authentication, making it a compelling choice for applications where heightened security is paramount. Biometric authentication not only reinforces security but also offers a seamless and user-friendly experience, aligning security measures with the imperative of usability in modern digital environments.
