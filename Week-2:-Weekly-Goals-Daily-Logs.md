@@ -35,6 +35,25 @@ See Daily Results
 
 ---
 
+## Daily Log 03.03.2024
+
+**Activity:**<br>
 | Goal                                                | Description                                                                                                                             | Status | Date       |
 |-----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|--------|------------|
 | Theory: Document Theory based on given Task 20 & 25 | Can define in detail Infrastructure Automation and Infrastructure Security                                                              | ✅      | 01.03.2024 |
+
+
+**Daily Goal:**<br>
+Document Theory based on given Task 20 & 25
+
+**[Daily Results]()**<br>
+
+**Problems and Hiccups:**<br>
+No Problems or Hiccups all went smoothly.
+
+**Resources:**<br>
+Various Forums, Wikipedia and YouTube
+
+**Evidence of comprehension:**<br>
+See Daily Results
+
