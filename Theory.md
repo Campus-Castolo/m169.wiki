@@ -86,3 +86,11 @@ Especially in a production environment infrastructure security is one of the mos
 - References
 - Examples
 
+## Firewall & Reverse Proxy
+Firewalls and Reverse Proxys are staple in securing your internet traffic and infrastructure from foreign interference. Here I will explain what they are and what they do.
+
+### Firewall
+A Firewall is software or hardware that checks packets for malicious contents. Initially, firewalls could only check up to OSI-layer 4, meaning that they could only operate on the transport layer. However, with next-gen firewalls (NGFWs), firewalls can operate in layers 3, 4, 5, 6, and 7. This means that NGFWs can operate on five layers in parallel, depending on the physical resources available. Additionally, a firewall is not only software; it is also a physical network device that you can place between the WAN and LAN to monitor and regulate internet traffic.
+
+### Reverse Proxy
+A Reverse Proxy acts as an intermediary. It directs traffic from source Any/0 to a specific address inside a protected network. For example, if you have a Web Server in a DMZ and you want it to access a DB Server inside a private subnet that is not directly accessible from the outside, you place a reverse proxy between them (logically speaking). Configure the reverse proxy to point to the destination address 192.168.0.0/32:[Port].
