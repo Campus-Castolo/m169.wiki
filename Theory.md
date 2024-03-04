@@ -87,13 +87,7 @@ A Firewall is software or hardware that checks packets for malicious contents. I
 A Reverse Proxy acts as an intermediary. It directs traffic from source Any/0 to a specific address inside a protected network. For example, if you have a Web Server in a DMZ and you want it to access a DB Server inside a private subnet that is not directly accessible from the outside, you place a reverse proxy between them (logically speaking). Configure the reverse proxy to point to the destination address 192.168.0.0/32:[Port].
 
 
-- User & Rights Management (optional)
-- SSH
-- Authentication & Authorization (optional)
-- Reflection
-- Questions
-- References
-- Examples
+
 
 # User & Rights Management
 User and rights management often done through a centralized IAM system like AWS IAM or AD DS. Used for restricting access to certain files, directories and physical locations.
