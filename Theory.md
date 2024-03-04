@@ -77,15 +77,6 @@ Version Control can be achieved by using a Git Version Control. You can use GitL
 # Infrastructure Security
 Especially in a production environment infrastructure security is one of the most important aspects. It's here to keep integrity, availability and protect user data. Here I will go over the essential key-points:
 
-- Firewall & Reverse Proxy
-- User & Rights Management (optional)
-- SSH
-- Authentication & Authorization (optional)
-- Reflection
-- Questions
-- References
-- Examples
-
 ## Firewall & Reverse Proxy
 Firewalls and Reverse Proxys are staple in securing your internet traffic and infrastructure from foreign interference. Here I will explain what they are and what they do.
 
@@ -94,3 +85,27 @@ A Firewall is software or hardware that checks packets for malicious contents. I
 
 ### Reverse Proxy
 A Reverse Proxy acts as an intermediary. It directs traffic from source Any/0 to a specific address inside a protected network. For example, if you have a Web Server in a DMZ and you want it to access a DB Server inside a private subnet that is not directly accessible from the outside, you place a reverse proxy between them (logically speaking). Configure the reverse proxy to point to the destination address 192.168.0.0/32:[Port].
+
+
+- User & Rights Management (optional)
+- SSH
+- Authentication & Authorization (optional)
+- Reflection
+- Questions
+- References
+- Examples
+
+# User & Rights Management
+User and rights management often done through a centralized IAM system like AWS IAM or AD DS. Used for restricting access to certain files, directories and physical locations.
+
+## Concepts
+User & Rights Management is a big area of expertise, hence people have created a rule of thumb of sorts. I will explain them here real quick:
+
+### Least User Privilege
+Users should always be assigned minimal permissions to everything only to an extent to which is doesn't pose a significant hinderance in work productivity. Meaning avoid giving users excessive privileges or additional ones, if really need be only give them provisional(temporary).
+
+### RBAC 
+RBAC is a principle that is also called `Role Based Access Control´. Giving a user/employee the appropriate access to what their role within the company represents. To really drive this home let me make an example: IAM (Identity Access Management) provided Jeremy with full control on his drive and only allows him to access the necessary tools he's qualified to deal with. Jeremy works in Human Resources and he only has access to Time Management tools and the employee database which has the employee's personal information in it and Jira for his tickets.
+
+### User Lifecycle Management
+User Lifecycle Management means that new employees/users get an onboarding on compliancy guidelines and basic code of conduct. They are given an `onboarding` on how to handle their tools and what they need to do their jobs. This also applies to users/employees who leave the ecosystem/firm/company in this case an `offboarding` is in order, in the offboarding process the user/employee will have their data wiped from the storage associated with their account and have their access privileges removed. Based on company policy their personal employee data may remain archived for up to 10 years after these 10 years the employee's data may be deleted. User Lifecycle also encapsulates the changes the user/employee makes during their career/time in the firm/company, for example: Pascal initially worked in administration and now gets transferred over to the firm's client communications unit as head of client communications. Pascal now need more extensive privileges and needs to lose some privileges he had before. This is called a `role change^
