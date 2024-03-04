@@ -45,6 +45,25 @@ You can then use these docker images as all-in-one services or based on the type
 
 ---
 
+# Sync and Async
+## Synchronous (Sync):
+
+Synchronous, or "sync," refers to a mode of operation where tasks occur in a sequential and blocking manner. In a synchronous process, each task must wait for the previous one to complete before moving on, creating a linear flow of execution. This synchronous behavior ensures that actions happen in a predetermined order, making it easier to predict and manage the program's state. However, the downside is that synchronous operations can introduce delays, especially if one task takes a considerable amount of time, potentially leading to inefficiencies in resource utilization.
+
+## Asynchronous (Async):
+
+Asynchronous, or "async," contrasts with synchronous by allowing tasks to operate independently and concurrently. In an asynchronous system, tasks can initiate and proceed without waiting for others to finish. This concurrent execution enhances efficiency, particularly when dealing with operations that may experience delays, such as network requests or file I/O. Async programming introduces mechanisms like callbacks, promises, or async/await syntax to handle the completion of tasks. This flexibility enables developers to create more responsive and resource-efficient applications, as it enables the program to continue executing other tasks while waiting for certain operations to complete.
+
+## Differences:
+
+The primary distinction between synchronous and asynchronous lies in their approach to task execution. In synchronous operations, tasks occur one after the other, with each task waiting for the completion of the previous one. On the other hand, asynchronous operations allow tasks to overlap, enabling concurrent execution and better resource utilization.
+
+Synchronous processes are well-suited for scenarios where tasks are dependent on each other's results and need a predictable order of execution. In contrast, asynchronous programming shines in situations where tasks can be executed independently, reducing overall waiting times and enhancing system responsiveness.
+
+Understanding the difference between synchronous and asynchronous programming is crucial for developers, as it influences the design and performance of applications. Async programming is particularly advantageous in scenarios where responsiveness and efficiency are paramount, such as in web development or applications with a heavy reliance on external services.
+
+---
+
 # Infrastructure Automation
 For a production environment automation is important, for example if a hot-fix or a patch for one of your applications has been released it's convenient for you to have a CI/CD Pipeline or something that can automate your environment. I will explain everything important about infrastructure automation.
 
