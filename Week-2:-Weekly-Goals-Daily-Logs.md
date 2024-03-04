@@ -32,3 +32,9 @@ No new ressources used
 
 **Evidence of comprehension:**<br>
 See Daily Results
+
+---
+
+| Goal                                                | Description                                                                                                                             | Status | Date       |
+|-----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|--------|------------|
+| Theory: Document Theory based on given Task 20 & 25 | Can define in detail Infrastructure Automation and Infrastructure Security                                                              | ✅      | 01.03.2024 |
