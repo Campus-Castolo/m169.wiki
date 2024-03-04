@@ -75,5 +75,14 @@ Version Control can be achieved by using a Git Version Control. You can use GitL
 ---
 
 # Infrastructure Security
-Especially in a production environment infrastructure security is one of the most important aspects. It's here to keep integrity, availability and protect user data.
+Especially in a production environment infrastructure security is one of the most important aspects. It's here to keep integrity, availability and protect user data. Here I will go over the essential key-points:
+
+- Firewall & Reverse Proxy
+- User & Rights Management (optional)
+- SSH
+- Authentication & Authorization (optional)
+- Reflection
+- Questions
+- References
+- Examples
 
