@@ -46,7 +46,8 @@ See Daily Results
 **Daily Goal:**<br>
 Document Theory based on given Task 20 & 25
 
-**[Daily Results]()**<br>
+**[Daily Results](Document Theory based on given Task 20 & 25)**<br>
+
 
 **Problems and Hiccups:**<br>
 No Problems or Hiccups all went smoothly.
