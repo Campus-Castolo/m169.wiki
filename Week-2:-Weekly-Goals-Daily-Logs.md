@@ -1,6 +1,8 @@
 ## Weekly goal
 |     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
 |----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------|
+|     Theory: Difference Sync and Async                          |     Define Async and Sync so that in the end I can teach and explain to   someone what Async and Sync is and how they differ from eachother    |     🏗️         |                    |
+|     Theory: What is the basic container enviornment            |     Can define how the basic container environment looks like                                                                                  |     🏗️         |                    |
 
 
 
