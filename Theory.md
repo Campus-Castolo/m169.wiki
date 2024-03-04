@@ -42,3 +42,14 @@ You then build the docker image, this is done by using the docker engine to buil
 The built docker image then gets pushed to a docker registry. A docker registry is a centralized platform/repository for storing and managing docker images.
 
 You can then use these docker images as all-in-one services or based on the type of application you've written as a microservice.
+
+---
+
+# Infrastructure Automation
+For a production environment automation is important, for example if a hot-fix or a patch for one of your applications has been released it's convenient for you to have a CI/CD Pipeline or something that can automate your environment. I will explain everything important about infrastructure automation.
+
+---
+
+# Infrastructure Security
+Especially in a production environment infrastructure security is one of the most important aspects. It's here to keep integrity, availability and protect user data.
+
