@@ -48,6 +48,30 @@ You can then use these docker images as all-in-one services or based on the type
 # Infrastructure Automation
 For a production environment automation is important, for example if a hot-fix or a patch for one of your applications has been released it's convenient for you to have a CI/CD Pipeline or something that can automate your environment. I will explain everything important about infrastructure automation.
 
+* Cloud Computing
+* Code Automation
+
+## Cloud Computing
+Cloud docker orchestration tools like RedHat OpenShift or AWS ECR (Elastic Container Repository) of course there are more but these are just to name a few. I will explain which aspects of cloud computing impact "Infrastructure automation" the most:
+
+### Load Balancing and Performance Scaling
+Load Balancing and Perfomance Scaling are one of the key-selling points for cloud computing, especially AWS or MS Azure. AWS is notorious for its easy to implement load balancing and performance scaling.
+
+Since you can simply incorporate a load balancer into your infrastructure and let it distribute the load based on values like traffic, visitors or other miscellaneous values. Performance scaling is a little more difficult however still simple in its complexity it just needs more steps to setup.
+
+### Monitoring and Alerting 
+Same thing goes for monitoring resources in the cloud. AWS makes this immensely easy given you only focus your monitoring on resources based in the cloud and not for example external services.
+
+Here you can just setup some metrics you want to monitor like traffic, RAM usage, CPU usage, etc. All of this can be configured in AWS Health or Cloud Watch. You can also directly configure alerts if a value/metric exceeds a certain threshold. You can set it up like so that it contacts you via email and even calls you on your phone directly
+
+## Code Automation
+
+### CI/CD
+CI/CD stands for Continuous Integration/Continuous Deployment meaning that when new versions of one of your used applications you used for your infrastructure comes out it automatically pulls the new image from the designated container registry (Docker Hub, GCR) and deploys it onto your platform.
+
+### Version Control
+Version Control can be achieved by using a Git Version Control. You can use GitLab or GitHub (one of the most prominent) or alternatively you can use Bitbucket or Liquibase. I'd highly recommend GitHub because it makes CI/CD more intuitive since it has prefabricated workflows for AWS and Azure. Version Controlling code can be beneficial because if you made a mistake and accidentally pushed it to a repository you can go back and revert the change.
+
 ---
 
 # Infrastructure Security
