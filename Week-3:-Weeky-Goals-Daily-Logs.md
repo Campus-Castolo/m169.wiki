@@ -3,3 +3,30 @@
 |-------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------|------------|
 | Document: Document Scope of Project | Define Scope of Project and security concern for the project and how to solve them. Define User & Access Management | 🏗️      | 05.03.2024 |
 
+
+
+---
+
+## Daily Log 02.03.2024
+
+**Activity:**<br>
+| Goal                                | Description                                                                                                         | Status | Date       |
+|-------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------|------------|
+| Document: Document Scope of Project | Define Scope of Project and security concern for the project and how to solve them. Define User & Access Management | 🏗️      | 05.03.2024 |
+
+**Daily Goal:**<br>
+Document: Document Scope of Project
+
+**Daily Results**<br>
+Daily Result are in the word document which will be shared with the teacher
+
+**Problems and Hiccups:**<br>
+Had a couple of comprehension questions
+
+**Resources:**<br>
+No resources used
+
+**Evidence of comprehension:**<br>
+See Daily Results
+
+---
