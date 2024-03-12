@@ -6,3 +6,27 @@
 | Setup: Dockerfile initial Docker Enviornment | Setup the initial docker enviornment that it can be created over a docker file               | 🏗️      |      |
 | Research: Docker Networks                    | Research on how to utilize docker networks right (security aspects, creation, communication) | 🏗️      |      |
 
+
+---
+
+## Daily Log 12.03.2024
+
+**Activity:**<br>
+
+
+**Daily Goal:**<br>
+Document: Document Scope of Project
+
+**Daily Results**<br>
+Daily Result are in the word document which will be shared with the teacher
+
+**Problems and Hiccups:**<br>
+Had a couple of comprehension questions
+
+**Resources:**<br>
+No resources used
+
+**Evidence of comprehension:**<br>
+See Daily Results
+
+---
