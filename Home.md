@@ -7,3 +7,5 @@ All theory given by ICT-Berufsbildung concerning m169
 # [Weekly Logs](https://github.com/Campus-Castolo/m169/wiki/Weekly-Goals---Daily-Logs)
 Goals and daily logs of Week 1
 
+# [M169 Projectdocumentation](https://tbzedu-my.sharepoint.com/:w:/r/personal/rayan_bopp_edu_tbz_ch/Documents/m169-proejct%20documentations.docx?d=w58c0acb945e54084a9123a0ddbea6520&csf=1&web=1&e=a9FKQL)
+Projectdocumentation
