@@ -22,7 +22,7 @@
 Document: Document Scope of Project
 
 **Daily Results**<br>
-Daily Result are in the word document which will be shared with the teacher
+Daily Result captured in Word
 
 **Problems and Hiccups:**<br>
 Had a couple of comprehension questions
