@@ -19,13 +19,13 @@
 | Concept: Concept Research                    | Concept and research docker enviornment                                                      | 🏗️      | 12.03.2024 |
 
 **Daily Goal:**<br>
-Document: Document Scope of Project
+Concept: Concept Research  
 
 **Daily Results**<br>
 Daily Result captured in Word
 
 **Problems and Hiccups:**<br>
-Had a couple of comprehension questions
+none
 
 **Resources:**<br>
 No resources used
