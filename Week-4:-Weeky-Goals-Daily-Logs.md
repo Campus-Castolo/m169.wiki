@@ -37,5 +37,5 @@ See Daily Results
 
 ## Weekly Recap
 
-**Have I reached my goals:**
+**Have I reached my goals:**<br>
 No I haven't since I was busy with a project at work. SDWAN
