@@ -13,11 +13,17 @@ Docker Networks offer versatile solutions for containerized environments, allowi
 
 3. **Hybrid Cloud Deployments**: Docker Networks allow for seamless communication between containers across on-premises and cloud environments, enabling organizations to leverage both infrastructures effectively.
 
-Docker Networks provide indispensable capabilities for a variety of use cases, including microservices architecture, multi-tier applications, and hybrid cloud deployments. By enabling efficient communication and connectivity between containers, Docker Networks empower developers and organizations to build, deploy, and manage containerized applications with agility, scalability, and reliability across diverse environments.
-
-
+Docker Networks provide indispensable capabilities for a variety of use cases, including microservices architecture, multi-tier applications, and hybrid cloud deployments. By enabling efficient communication and connectivity between containers.
 
 ## Docker Network Types
+If you ever created a docker network over Portainer you may have noticed that there are multiple network types you could use to configure your own customized docker network. Then you also may have realized that they aren't really types but more akin to divers for the docker network. There a five different drivers, these drivers are the following:
+
+1. `bridge:`
+2. `host:`
+3. `overlay:`
+4. `ipvlan:`
+5. `macvlan:`
+
 
 ## Basic Docker Networks Setup
 
