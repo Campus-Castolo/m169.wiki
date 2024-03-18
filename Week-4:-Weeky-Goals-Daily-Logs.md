@@ -5,7 +5,7 @@
 | Setup: Initial Docker Enviornment            | Setup the initial docker enviornment and see if everything works.                            | 🏗️      |            |
 | Setup: Dockerfile initial Docker Enviornment | Setup the initial docker enviornment that it can be created over a docker file               | 🏗️      |            |
 | Research: Docker Networks                    | Research on how to utilize docker networks right (security aspects, creation, communication) | 🏗️      |            |
-| Concept: Concept Research                    | Concept and research docker enviornment                                                      | 🏗️      | 12.03.2024 |
+| Concept: Concept Research                    | Concept and research docker enviornment                                                      | ✅      | 12.03.2024 |
 
 
 ---
