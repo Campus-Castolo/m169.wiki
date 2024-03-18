@@ -16,7 +16,7 @@
 
 | Goal                                         | Description                                                                                  | Status | Date       |
 |----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
-| Concept: Concept Research                    | Concept and research docker enviornment                                                      | 🏗️      | 12.03.2024 |
+| Concept: Concept Research                    | Concept and research docker enviornment                                                      | ✅     | 12.03.2024 |
 
 **Daily Goal:**<br>
 Concept: Concept Research  
@@ -34,3 +34,8 @@ No resources used
 See Daily Results
 
 ---
+
+## Weekly Recap
+
+**Have I reached my goals:**
+No I haven't since I was busy with a project at work. SDWAN
