@@ -15,7 +15,7 @@
 
 | Goal                                         | Description                                                                                  | Status | Date       |
 |----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
-| Research: Docker Networks                    | Research on how to utilize docker networks right (security aspects, creation, communication) | ✅     |            | 18.03.2024
+| Research: Docker Networks                    | Research on how to utilize docker networks right (security aspects, creation, communication) | ✅     |             18.03.2024 |
 
 **Daily Goal:**<br>
 Concept: Concept Research  
