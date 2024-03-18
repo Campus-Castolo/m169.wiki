@@ -24,7 +24,7 @@ If you ever created a docker network over Portainer you may have noticed that th
 4. `ipvlan`
 5. `macvlan`
 
-and there is an additional one however it is just designated as `none` so I won't include it in the list. S
+There is an additional one however it is just designated as `none` so I won't include it in the list.
 
 
 ## Basic Docker Networks Setup
