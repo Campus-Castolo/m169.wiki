@@ -9,7 +9,5 @@ Explanation; What are Docker Volumes? What are they used for? How to set them up
 
 ---
 
-# Extra
-
-## [Docker Tools]()
+# [Docker Tools]()
 Every tool that is useful, and helps with setting up a docker infrastructure.
