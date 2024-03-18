@@ -9,7 +9,7 @@
 
 ---
 
-## Daily Log 12.03.2024
+## Daily Log 18.03.2024
 
 **Activity:**<br>
 
@@ -18,10 +18,10 @@
 | Research: Docker Networks                    | Research on how to utilize docker networks right (security aspects, creation, communication) | ✅     |             18.03.2024 |
 
 **Daily Goal:**<br>
-Concept: Concept Research  
+Research: Docker Networks
 
 **Daily Results**<br>
-Daily Result captured in Word
+Research: Captured in Wiki see here [📄Docker Networks]()
 
 **Problems and Hiccups:**<br>
 none
