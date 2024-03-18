@@ -18,11 +18,13 @@ Docker Networks provide indispensable capabilities for a variety of use cases, i
 ## Docker Network Types
 If you ever created a docker network over Portainer you may have noticed that there are multiple network types you could use to configure your own customized docker network. Then you also may have realized that they aren't really types but more akin to divers for the docker network. There a five different drivers, these drivers are the following:
 
-1. `bridge:`
-2. `host:`
-3. `overlay:`
-4. `ipvlan:`
-5. `macvlan:`
+1. `bridge`
+2. `host`
+3. `overlay`
+4. `ipvlan`
+5. `macvlan`
+
+and there is an additional one however it is just designated as `none` so I won't include it in the list. S
 
 
 ## Basic Docker Networks Setup
