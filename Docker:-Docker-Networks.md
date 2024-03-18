@@ -23,9 +23,16 @@ If you ever created a docker network over Portainer you may have noticed that th
 3. `overlay`
 4. `ipvlan`
 5. `macvlan`
+6. `none`
 
-There is an additional one however it is just designated as `none` so I won't include it in the list.
+The effects on the docker network depend on the driver used, each driver has a different effect. See below for more information:
 
+1. `bridge:` When using the bridge driver the docker network will use the default network driver, meaning it'll have access to the internet of the hosts driver. It uses NAT for this, to create a distinct network from the host.
+2. `host:` When using the host driver the docker network will remove the isolation between host and container network, meaning it will directly use the network interface. Meaning that they wont have their own dedicated network stack and ip-address'. 
+3. `overlay:` When using the bridge driver for the docker network the containers within the docker networks are most likely operating on docker swarm, cloud or different hosts/nodes. The `overlay` driver allows to have interconnectivity between multiple nodes, by allowing the daemons to communicate with eachother.
+4. `ipvlan`
+5. `macvlan`
+6. `none`
 
 ## Basic Docker Networks Setup
 
