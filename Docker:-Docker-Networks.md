@@ -43,10 +43,14 @@ According to this logical network plan we have one docker network with `one phpm
 
 Okay, first we start with creating the docker network fortunately for us it is easy since the command is structured simple:
 
-         docker network [Option] [Value]
+```bash
+docker network [Option] [Value]
+```
 
 In our case `option` would be `create` and our `value` would be `network.test`. The command that does this would look like this:
 
-         docker network create network.test
+```bash
+docker network create network.test
+```
 
 ## Advanced Docker Networks Setup
