@@ -66,5 +66,97 @@ docker network create network.test
 
 With this we have successfully created the docker network `network.test`
 
+### image pull of phpmyadmin
+Pulling a image, off of a docker contaier repository is very simple in nature just copy and paste the following command:
 
-## Advanced Docker Networks Setup
+```bash
+docker pull [image:tag]
+```
+
+In our case `[image:tag]` will be replaced with the actual name and tag of our docker image we want to use:
+
+```bash
+docker pull phpmyadmin:latest
+```
+
+Now you have a docker image on your computer you can verify this by executing the following command:
+
+```bash
+docker image ls
+```
+
+this will output the following
+
+```plaintext
+REPOSITORY            TAG       IMAGE ID       CREATED         SIZE
+phpmyadmin            latest    5f11582196a4   16 months ago   287MB
+```
+
+### image pull of mysql
+
+Similarly, let's pull the MySQL image using the following command:
+
+```bash
+docker pull mysql:latest
+```
+
+This will download the latest MySQL image from the Docker repository onto your local machine. To confirm that the image has been successfully downloaded, you can execute:
+
+```bash
+docker image ls
+```
+
+This command will display a list of Docker images currently available on your machine, including the newly pulled MySQL image.
+
+```plaintext
+REPOSITORY            TAG       IMAGE ID       CREATED         SIZE
+phpmyadmin            latest    5f11582196a4   16 months ago   287MB
+mysql                 latest    5f11821245a4   16 months ago   136MB
+```
+
+### Creation of Docker Volume for phpmyadmin
+
+Now, let's create a Docker volume for phpMyAdmin using the following command:
+
+```bash
+docker volume create phpmyadmin_data
+```
+
+This will create a Docker volume named `phpmyadmin_data` which will be used to persist phpMyAdmin data.
+
+### Creation of Docker Volume for MySQL
+
+Similarly, create a Docker volume for MySQL with the following command:
+
+```bash
+docker volume create mysql_data
+```
+
+This command will create a Docker volume named `mysql_data` which will be used to persist MySQL data.
+
+### Creation of Docker Container MySQL
+
+Now, let's create a Docker container for MySQL using the following command:
+
+```bash
+docker run -d --name mysql_container --network network.test -v mysql_data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=root_password mysql:latest
+```
+
+This command will create a Docker container named `mysql_container` running MySQL, connected to the `network.test` network, and utilizing the `mysql_data` volume to persist its data. Replace `root_password` with your desired MySQL root password.
+
+### Creation of Docker Container phpMyAdmin
+
+Finally, create a Docker container for phpMyAdmin using the following command:
+
+```bash
+docker run -d --name phpmyadmin_container --network network.test -p 8080:80 -v phpmyadmin_data:/var/lib/phpmyadmin -e PMA_HOST=mysql_container phpmyadmin:latest
+```
+
+This command will create a Docker container named `phpmyadmin_container` running phpMyAdmin, connected to the `network.test` network, and accessible via port 8080 on the host machine. It will utilize the `phpmyadmin_data` volume to persist its data and will be configured to connect to the MySQL container named `mysql_container`.
+
+---
+
+## Resources
+a good resource for this would be the following:
+
+[docker network](https://medium.com/@augustineozor/understanding-docker-bridge-network-6e499da50f65)
