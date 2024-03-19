@@ -29,10 +29,10 @@ The effects on the docker network depend on the driver used, each driver has a d
 
 1. `bridge:` When using the bridge driver the docker network will use the default network driver, meaning it'll have access to the internet of the hosts driver. It uses NAT for this, to create a distinct network from the host.
 2. `host:` When using the host driver the docker network will remove the isolation between host and container network, meaning it will directly use the network interface. Meaning that they wont have their own dedicated network stack and ip-address'. 
-3. `overlay:` When using the bridge driver for the docker network the containers within the docker networks are most likely operating on docker swarm, cloud or different hosts/nodes. The `overlay` driver allows to have interconnectivity between multiple nodes, by allowing the daemons to communicate with eachother.
-4. `ipvlan`
-5. `macvlan`
-6. `none`
+3. `overlay:` When using the bridge driver for the docker network the containers within the docker networks are most likely operating on docker swarm, cloud or different hosts/nodes. The `overlay` driver allows to have interconnectivity between multiple nodes, by allowing the daemons to communicate with each other.
+4. `ipvlan:` When using the ipvlan driver in Docker, the Docker network leverages the physical or virtual interfaces of the host directly. This unique approach offers enhanced performance compared to other network drivers, as it circumvents the overhead associated with virtual bridges. Additionally, it grants administrators full control over IPv4 and IPv6 configurations.
+5. `macvlan:` When using the macvlan driver in Docker, containers are indeed assigned MAC addresses that are distinct from the host's MAC address. These MAC addresses are typically associated with the containers' virtual network interfaces, which are created by the macvlan driver.
+6. `none:` When using the `none` driver or simply said no driver it will completely isolate the docker containers contained in the docker network from the outside world (Outside world being external environment e.g. Host and other docker networks and nodes)
 
 ## Basic Docker Networks Setup
 
