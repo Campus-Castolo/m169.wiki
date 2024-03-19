@@ -41,4 +41,12 @@ Creating a basic docker network is pretty easy. As you now know docker networks 
 
 According to this logical network plan we have one docker network with `one phpmyadmin` and `mysql` container in it. replicating this is pretty easy for this we only need 7 commands which can be shortened to 5, since you can leave out the `docker image pull` command, because it does this automatically if the image isn't available on local.
 
+Okay, first we start with creating the docker network fortunately for us it is easy since the command is structured simple:
+
+         docker network [Option] [Value]
+
+In our case `option` would be `create` and our `value` would be `network.test`. The command that does this would look like this:
+
+         docker network create network.test
+
 ## Advanced Docker Networks Setup
