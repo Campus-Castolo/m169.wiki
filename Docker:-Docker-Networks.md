@@ -35,6 +35,10 @@ The effects on the docker network depend on the driver used, each driver has a d
 6. `none:` When using the `none` driver or simply said no driver it will completely isolate the docker containers contained in the docker network from the outside world (Outside world being external environment e.g. Host and other docker networks and nodes)
 
 ## Basic Docker Networks Setup
+Creating a basic docker network is pretty easy. As you now know docker networks are here in order to isolate containers from the host system (logically speaking). 
 
+<img src="https://github.com/Campus-Castolo/m169/assets/125958687/fcb067db-e65e-46dd-abb6-1f0ca3276042" alt="Your Image" width="450" height="450">
+
+According to this logical network plan we have one docker network with `one phpmyadmin` and `mysql` container in it. replicating this is pretty easy for this we only need 7 commands which can be shortened to 5, since you can leave out the `docker image pull` command, because it does this automatically if the image isn't available on local.
 
 ## Advanced Docker Networks Setup
