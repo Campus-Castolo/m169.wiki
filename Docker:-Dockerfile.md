@@ -81,6 +81,14 @@ Explanation:
 
 This Dockerfile defines a Docker image that packages a Node.js application. When a container is created from this image, it will run the Node.js application defined in `index.js` and listen for incoming connections on port 3000.
 
-## Basic setup: Docker environment over Dockerfile
+## Basic setup: Docker container over Dockerfile
 
-For this basic Docker environment that is created over a dockerfile we
+Let's create a basic docker container over a Dockerfile. The idea behind this test is to deploy a base ubuntu image with apache2 directly installed over the Dockerfile.
+
+For this we firstly need to create a folder, let's name it `apache server`.
+
+```bash
+mkdir apache-server
+```
+
+With this command a folder/directory called `apache-server` is created in the location
