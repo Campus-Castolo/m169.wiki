@@ -42,16 +42,16 @@ Setting up a Docker volume is a straightforward process. Docker volumes are used
    You can create a Docker volume using the `docker volume create` command. For example:
 
    ```
-   docker volume create my_volume
+   docker volume create docker-volume-setup-example
    ```
 
-   This will create a volume named `my_volume`.
+   This will create a volume named `docker-volume-setup-example`.
 
 2. **Mount the Volume to a Container**:
    You can mount a volume to a container when you run it using the `-v` or `--volume` flag followed by the volume name and the mount point within the container. For example:
 
    ```
-   docker run -d --name my_container -v my_volume:/data my_image
+   docker run -d --name my_container -v docker-volume-setup-example:/data portainer
    ```
 
    In this example, the volume `my_volume` is mounted to the `/data` directory within the container.
@@ -69,7 +69,7 @@ Setting up a Docker volume is a straightforward process. Docker volumes are used
    You can inspect the details of a specific volume using the `docker volume inspect` command. For example:
 
    ```
-   docker volume inspect my_volume
+   docker volume inspect docker-volume-setup-example
    ```
 
    This will give you detailed information about the volume, including its mount point on the host system.
@@ -81,7 +81,7 @@ Setting up a Docker volume is a straightforward process. Docker volumes are used
    If you no longer need the volume, you can remove it using the `docker volume rm` command. For example:
 
    ```
-   docker volume rm my_volume
+   docker volume rm docker-volume-setup-example
    ```
 
    This will delete the volume from your system.
