@@ -74,7 +74,7 @@ See Daily Results
 | Goal                                         | Description                                                                                  | Status | Date       |
 |----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
 | Setup: Dockerfile testing Docker Container | Test Setup docker comtainer that it can be created over a docker file               | ✅      | 20.03.2024             |
-
+| Document: Docker           | Document; What is Docker? Where is it used? How to setup on Linux and Windows                | ✅      |    20.03.2024        |
 **Daily Goal:**<br>
 Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Dockerfile.
 
