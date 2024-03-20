@@ -30,3 +30,8 @@ No resources used
 See Daily Results
 
 ---
+
+## Weekly Recap
+**Have I reached my goals:**
+
+Yes, I have reached all my goals for this week
