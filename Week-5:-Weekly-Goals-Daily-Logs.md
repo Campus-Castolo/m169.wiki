@@ -77,10 +77,10 @@ See Daily Results
 Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Dockerfile.
 
 **Daily Results**<br>
-Research: Captured in Wiki see here [📄Docker: Dockerfile ](#)
+Research: Captured in Wiki see here [📄Docker: Dockerfile ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Dockerfile)
 
 **Problems and Hiccups:**<br>
-none
+Problem with creating own docker image, problem dockerfile with command on line 3 revised so that it works.
 
 **Resources:**<br>
 
