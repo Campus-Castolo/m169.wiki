@@ -141,6 +141,21 @@ After this you have crafted your own docker image. You can see all docker images
 docker images
 ```
 
-In my case this :
+In my case the output would look something like this:
 
+```plaintext
+REPOSITORY            TAG       IMAGE ID       CREATED          SIZE
+apache_image          1.0       c071b58a96be   40 seconds ago   235MB
+portainer/portainer   latest    5f11582196a4   16 months ago    287MB
+```
 
+To run the docker container from the image execute following command:
+
+```bash
+docker run --name myapache -d -p 80:80 apache_image:1.0
+```
+
+The output should look something like this:
+
+```plaintext
+```
