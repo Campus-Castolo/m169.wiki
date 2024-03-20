@@ -87,5 +87,71 @@ Setting up a Docker volume is a straightforward process. Docker volumes are used
    This will delete the volume from your system.
 
 ## Basic Setup: Persistent data with docker volumes
+Giving a docker container persistent data with docker volumes is best done over another docker related file. Here we will use docker-compose.yaml
+You can read more to docker-compose here in my Wiki [📄Docker: Docker-Compose]()
 
+### Step 1: Create a Dockerfile for Apache Image
+
+Create a `Dockerfile` with the following content in your project directory:
+
+```Dockerfile
+FROM httpd:latest
+```
+
+This will use the latest version of Apache HTTP Server available on Docker Hub.
+
+### Step 2: Create a Docker Compose File
+
+Create a `docker-compose.yml` file in the same directory with the following content:
+
+```yaml
+version: '3'
+
+services:
+  apache:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - docker-volume-setup-example:/usr/local/apache2/htdocs
+    ports:
+      - "80:80"
+
+volumes:
+  docker-volume-setup-example:
+    driver: local
+```
+
+In this Compose file:
+
+- We define a service named `apache` using the image built from the Dockerfile we created.
+- We mount the volume `docker-volume-setup-example` to the Apache container at `/usr/local/apache2/htdocs`. This is where Apache typically serves files from.
+- Port 80 of the container is exposed to port 80 on the host.
+- We define a named volume `docker-volume-setup-example` using the `local` driver.
+
+### Step 3: Build and Run the Environment
+
+Open your terminal and navigate to the directory where your `docker-compose.yml` and `Dockerfile` are located.
+
+Run the following command to build and run the Docker environment:
+
+```bash
+docker-compose up -d
+```
+
+This command will build the Apache image using the Dockerfile and start the container based on the configuration in the `docker-compose.yml` file. The `-d` flag runs the containers in detached mode, meaning they will run in the background.
+
+### Step 4: Test the Setup
+
+You can now access your Apache server in your browser by navigating to `http://localhost`. Any files you place in the `docker-volume-setup-example` volume will be served by Apache.
+
+### Step 5: Stopping and Removing the Environment
+
+When you're done testing, you can stop and remove the Docker environment using the following command:
+
+```bash
+docker-compose down
+```
+
+This will stop and remove the containers defined in the `docker-compose.yml` file, but it will preserve the named volume `docker-volume-setup-example`, keeping your data intact for future use.
 
