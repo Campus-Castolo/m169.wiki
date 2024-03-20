@@ -66,7 +66,7 @@ See Daily Results
 
 ---
 
-## Daily Log 19.03.2024
+## Daily Log 20.03.2024
 
 **Activity:**<br>
 | Goal                                         | Description                                                                                  | Status | Date       |
@@ -84,10 +84,10 @@ none
 
 **Resources:**<br>
 
-- [🎞️Docker networking is CRAZY!! (you need to learn it) by Network Chuck](https://www.youtube.com/watch?v=bKFMS5C4CG0&pp=ygUPRG9rY2VyIE5ldHdvcmtz)
-- [📄Understanding Docker bridge networks](https://medium.com/@augustineozor/understanding-docker-bridge-network-6e499da50f65)
-- [📄Docker Documentation Network Drivers](https://docs.docker.com/network/drivers/)
-- [📄Docker Documentation Network](https://docs.docker.com/network/)
+- [🎞️What is Dockerfile | How to create and build Dockerfile | Dockerfile Basic Commands by Automation Step by Step](https://www.youtube.com/watch?v=LQjaJINkQXY)
+- [📄Docker Documentation: Containerize and Application](https://docs.docker.com/get-started/02_our_app/)
+- [📄Creating a Dockerfile](https://www.pluralsight.com/cloud-guru/labs/aws/creating-a-dockerfile?utm_source=bing&utm_medium=paid-search&utm_campaign=upskilling-and-reskilling&utm_term=ssi-emea-bing-dynamic&utm_content=free-trial&msclkid=b857bd8bb89e146f2d59d8712c2eac41)
+- [📄Docker Documentation: Dockerfile](https://docs.docker.com/reference/dockerfile/)
 
 **Evidence of comprehension:**<br>
 See Daily Results
