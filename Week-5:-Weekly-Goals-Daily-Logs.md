@@ -81,6 +81,7 @@ Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Doc
 
 **Daily Results**<br>
 Research: Captured in Wiki see here [📄Docker: Dockerfile ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Dockerfile)
+Documentation: Captured in Wiki see here [📄Docker: Introduction](https://github.com/Campus-Castolo/m169/wiki/Docker:-Introduction)
 
 **Problems and Hiccups:**<br>
 Problem with creating own docker image, problem dockerfile with command on line 3 revised so that it works.
