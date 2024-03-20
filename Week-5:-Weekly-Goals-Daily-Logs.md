@@ -37,8 +37,6 @@ See Daily Results
 
 ---
 
-##
-
 ## Daily Log 19.03.2024
 
 **Activity:**<br>
@@ -51,7 +49,7 @@ See Daily Results
 Setup: Docker Networks test 
 
 **Daily Results**<br>
-Research: Captured in Wiki see here [📄Docker Networks](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Networks)
+Research: Captured in Wiki see here [📄Docker: Networks](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Networks)
 
 **Problems and Hiccups:**<br>
 none
@@ -67,3 +65,29 @@ none
 See Daily Results
 
 ---
+
+## Daily Log 19.03.2024
+
+**Activity:**<br>
+| Goal                                         | Description                                                                                  | Status | Date       |
+|----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
+| Setup: Dockerfile initial Docker Enviornment | Setup the initial docker enviornment that it can be created over a docker file               | 🏗️      |            |
+
+**Daily Goal:**<br>
+Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Dockerfile.
+
+**Daily Results**<br>
+Research: Captured in Wiki see here [📄Docker: Dockerfile ](#)
+
+**Problems and Hiccups:**<br>
+none
+
+**Resources:**<br>
+
+- [🎞️Docker networking is CRAZY!! (you need to learn it) by Network Chuck](https://www.youtube.com/watch?v=bKFMS5C4CG0&pp=ygUPRG9rY2VyIE5ldHdvcmtz)
+- [📄Understanding Docker bridge networks](https://medium.com/@augustineozor/understanding-docker-bridge-network-6e499da50f65)
+- [📄Docker Documentation Network Drivers](https://docs.docker.com/network/drivers/)
+- [📄Docker Documentation Network](https://docs.docker.com/network/)
+
+**Evidence of comprehension:**<br>
+See Daily Results
