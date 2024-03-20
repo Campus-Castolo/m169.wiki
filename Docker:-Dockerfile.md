@@ -12,8 +12,6 @@ This short sentence describes Dockerfiles pretty well. However there is more to 
 
 As mentioned, before the Dockerfile contains a series of instructions. These instructions allow the Docker daemon to execute certain tasks/commands and access files. I've only mentioned one instruction so far, that being `CMD`, which allows the Docker daemon to execute default commands. There are many more and I will list some of them here:
 
-Instructions in a Dockerfile are the building blocks used to define the steps needed to create a Docker image. Each instruction serves a specific purpose in configuring the image and defining its behavior when containers are instantiated from it. Here are some common instructions used in Dockerfiles:
-
 1. **FROM**: Specifies the base image to use for the Docker build, for example `portainer`. Every Dockerfile must start with a `FROM` instruction, this `FROM` instruction indicates the start for the image build process.
 
 2. **RUN**: Executes commands inside the Docker image during the build process. It's commonly used for installing packages, setting up dependencies, and performing other build-time tasks.
@@ -31,8 +29,6 @@ Instructions in a Dockerfile are the building blocks used to define the steps ne
 8. **ENTRYPOINT**: Similar to `CMD`, but it provides a way to configure a container that will run as an executable. The specified command or script is the entry point for the container, and `CMD` values are treated as arguments to `ENTRYPOINT`.
 
 9. **VOLUME**: Creates a mount point with the specified name and marks it as externally mountable. It's used to allow persistent storage or to share data between containers or between a container and the host system.
-
-These instructions, along with others, allow developers to define the environment, dependencies, and behavior of their applications within Docker containers, providing a standardized and portable way to package and deploy software.
 
 ## Usecases
 ## Examples
