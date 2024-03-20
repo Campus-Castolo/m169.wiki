@@ -24,7 +24,8 @@
 Research: Docker Networks
 
 **Daily Results**<br>
-Research: Captured in Wiki see here [📄Docker Networks](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Networks)
+
+- Research: Captured in Wiki see here [📄Docker Networks](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Networks)
 
 **Problems and Hiccups:**<br>
 none
@@ -51,7 +52,8 @@ See Daily Results
 Setup: Docker Networks test 
 
 **Daily Results**<br>
-Research: Captured in Wiki see here [📄Docker: Networks](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Networks)
+
+- Research: Captured in Wiki see here [📄Docker: Networks](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Networks)
 
 **Problems and Hiccups:**<br>
 none
@@ -82,9 +84,11 @@ See Daily Results
 Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Dockerfile.
 
 **Daily Results**<br>
-Research: Captured in Wiki see here [📄Docker: Dockerfile ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Dockerfile)
 
-Documentation: Captured in Wiki see here [📄Docker: Introduction](https://github.com/Campus-Castolo/m169/wiki/Docker:-Introduction)
+- Research: Captured in Wiki see here [📄Docker: Dockerfile ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Dockerfile)
+- Research: Captured in Wiki see here [📄Docker: Docker Volume](https://github.com/Campus-Castolo/m169/wiki/Docker%3A-Volumes/_edit)
+- Documentation: Captured in Wiki see here [📄Docker: Introduction](https://github.com/Campus-Castolo/m169/wiki/Docker:-Introduction)
+
 
 **Problems and Hiccups:**<br>
 Problem with creating own docker image, problem dockerfile with command on line 3 revised so that it works.
