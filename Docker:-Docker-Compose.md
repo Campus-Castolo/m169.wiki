@@ -6,4 +6,4 @@
 
 ## Example
 
-## Basic setup
+## Basic Setup: Persistent data with docker volumes
