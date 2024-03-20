@@ -68,6 +68,8 @@ none
 
 ---
 
+## Weekly Recap
+
 **Have I achieved my weekly goals?**<br>
 No I Have not, I will document the following goals next week:
 
