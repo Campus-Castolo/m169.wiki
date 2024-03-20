@@ -3,7 +3,7 @@
 | Goal                                         | Description                                                                                  | Status | Date       |
 |----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
 | Setup: Initial Docker Enviornment            | Setup the initial docker enviornment and see if everything works.                            | 🏗️      |            |
-| Setup: Dockerfile initial Docker Enviornment | Setup the initial docker enviornment that it can be created over a docker file               | ✅      | 20.03.2024            |
+| Setup: Dockerfile initial Docker Enviornment | Setup the initial docker enviornment that it can be created over a docker file               | 🏗️      |             |
 | Research: Docker Networks                    | Research on how to utilize docker networks right (security aspects, creation, communication) | ✅      | 18.03.2024 |
 | Setup: Docker Networks test                      | Practical Docker Network setup                                                               | ✅      | 19.03.2024 |
 
