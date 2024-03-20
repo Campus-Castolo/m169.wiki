@@ -158,4 +158,23 @@ docker run --name myapache -d -p 80:80 apache_image:1.0
 The output should look something like this:
 
 ```plaintext
+09386d0f293700b6d3d478a089ab6bf216a64fccf9c44c1bd96db4ae69ad2318
 ```
+
+Check if your container is running by using following command:
+
+```bash
+docker ps
+```
+
+Output should look something like this:
+
+```plaintext
+CONTAINER ID   IMAGE                 COMMAND                  CREATED         STATUS         PORTS                                        NAMES
+09386d0f2937   apache_image:1.0      "apache2ctl -D FOREG…"   6 seconds ago   Up 5 seconds   0.0.0.0:80->80/tcp                           myapache
+7e7e2c160949   portainer/portainer   "/portainer"             13 days ago     Up 26 hours    8000/tcp, 9443/tcp, 0.0.0.0:9000->9000/tcp   portainer
+```
+
+To check if the Apache2 service is actually running you can just type in `localhost` in your URL-Bar and it should give you back the default Apache2 webpage:
+
+<img src="https://github.com/Campus-Castolo/m169/assets/125958687/5e4ca0db-4afe-42ca-8f06-a1775a2ab324" alt="image" width="520" height="520">
