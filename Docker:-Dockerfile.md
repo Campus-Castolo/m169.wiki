@@ -177,4 +177,4 @@ CONTAINER ID   IMAGE                 COMMAND                  CREATED         ST
 
 To check if the Apache2 service is actually running you can just type in `localhost` in your URL-Bar and it should give you back the default Apache2 webpage:
 
-<img src="https://github.com/Campus-Castolo/m169/assets/125958687/5e4ca0db-4afe-42ca-8f06-a1775a2ab324" alt="image" width="520" height="520">
+<img src="https://github.com/Campus-Castolo/m169/assets/125958687/5e4ca0db-4afe-42ca-8f06-a1775a2ab324" alt="image" width="960" height="520">
