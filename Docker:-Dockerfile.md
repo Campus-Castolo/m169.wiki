@@ -117,3 +117,30 @@ You can then press `CTRL+X` then `Y` and save the file, after that you just want
 ```bash
 docker build -t apache_image:1.0 .
 ```
+
+After running this command successfully you should get the following output:
+
+```pwsh
+[+] Building 78.4s (6/6) FINISHED                                                                                                                 docker:default
+ => [internal] load .dockerignore                                                                                                                           0.0s
+ => => transferring context: 2B                                                                                                                             0.0s
+ => [internal] load build definition from Dockerfile                                                                                                        0.0s
+ => => transferring dockerfile: 175B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/ubuntu:latest                                                                                            3.6s
+ => CACHED [1/2] FROM docker.io/library/ubuntu@sha256:77906da86b60585ce12215807090eb327e7386c8fafb5402369e421f44eff17e                                      0.0s
+ => [2/2] RUN apt update && apt install -y apache2 apache2-utils && apt clean                                                                              73.8s
+ => exporting to image                                                                                                                                      1.0s
+ => => exporting layers                                                                                                                                     0.9s
+ => => writing image sha256:c071b58a96be0088bc83cb7b0ae59f26d0fd75393e7ea806d0b26840babe5411                                                                0.0s
+ => => naming to docker.io/library/apache_image:1.0                                                                                                         0.0s
+```
+
+After this you have crafted your own docker image. You can see all docker images you currently have on your computer by executing the following command:
+
+```bash
+docker images
+```
+
+In my case this :
+
+
