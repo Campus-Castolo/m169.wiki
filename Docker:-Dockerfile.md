@@ -91,4 +91,29 @@ For this we firstly need to create a folder, let's name it `apache server`.
 mkdir apache-server
 ```
 
-With this command a folder/directory called `apache-server` is created in the location
+With this command a folder/directory called `apache-server` is created in your current working directory.
+
+After having created the folder we now want to create a file in that folder, that file will be the Dockerfile, this can be achieved by executing the following commands:
+
+```bash
+cd apache-server
+nano Dockerfile
+```
+
+In this Dockerfile you want to copy/paste the following instruction set:
+
+```plaintext
+FROM ubuntu 
+RUN apt update 
+RUN apt install –y apache2 
+RUN apt install –y apache2-utils 
+RUN apt clean 
+EXPOSE 80
+CMD [“apache2ctl”, “-D”, “FOREGROUND”]
+```
+
+You can then press `CTRL+X` then `Y` and save the file, after that you just want to build the image this can be done with the following command:
+
+```bash
+docker build -t apache_image:1.0 .
+```
