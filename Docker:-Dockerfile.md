@@ -51,5 +51,34 @@ Using Dockerfiles, as mentioned before, helps encapsulate applications and servi
 In essence, Dockerfiles play a crucial role in modern software development and deployment workflows, offering a standardized and efficient way to package, distribute, and run applications in a variety of environments.
 
 ## Examples
+The following Dockerfile will use a base NodeJS image, with the version 18.  When a container is created from this image, it will run the Node.js application defined in `index.js` and listen for incoming connections on port 3000.
+
+```Dockerfile
+FROM node:18
+
+WORKDIR /usr/src/app
+
+COPY package*.json ./
+
+RUN npm install
+
+COPY . .
+
+EXPOSE 3000
+
+CMD ["node", "index.js"]
+```
+
+Explanation:
+
+- `FROM node:18`: Specifies the base image as Node.js version 18.
+- `WORKDIR /usr/src/app`: Sets the working directory inside the container.
+- `COPY package*.json ./`: Copies `package.json` and `package-lock.json` from the host into the container's working directory.
+- `RUN npm install`: Installs application dependencies based on the `package.json`.
+- `COPY . .`: Copies the rest of the application code into the container's working directory.
+- `EXPOSE 3000`: Documents that the container listens on port 3000 at runtime.
+- `CMD ["node", "index.js"]`: Specifies the command to run the application when the container starts.
+
+This Dockerfile defines a Docker image that packages a Node.js application. When a container is created from this image, it will run the Node.js application defined in `index.js` and listen for incoming connections on port 3000.
 
 ## Basic setup: Docker environment over Dockerfile
