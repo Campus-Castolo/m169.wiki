@@ -54,7 +54,7 @@ Setting up a Docker volume is a straightforward process. Docker volumes are used
    docker run -d --name my_container -v docker-volume-setup-example:/data portainer
    ```
 
-   In this example, the volume `my_volume` is mounted to the `/data` directory within the container.
+   In this example, the volume `docker-volume-setup-example` is mounted to the `/data` directory within the container.
 
 3. **Verify the Volume**:
    You can list all volumes using the `docker volume ls` command:
