@@ -4,11 +4,11 @@
 |--------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
 | Setup: Initial Docker Enviornment          | Setup the initial docker enviornment and see if everything works.                            | 🏗️      |            |
 | Setup: Dockerfile testing Docker Container | Test Setup docker comtainer that it can be created over a docker file                        | ✅      | 20.03.2024 |
-| Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | 🏗️      |            |
-| Document: Docker           | Document; What is Docker? Where is it used? How to setup on Linux and Windows                | ✅      |    20.03.2024        |
+| Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
+| Document: Docker                           | Document What is Docker? Where is it used? How to setup on Linux and Windows                 | ✅      | 20.03.2024 |
 | Research: Docker Networks                  | Research on how to utilize docker networks right (security aspects, creation, communication) | ✅      | 18.03.2024 |
+| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | ⚒️      |            |
 | Setup: Docker Networks test                | Practical Docker Network setup                                                               | ✅      | 19.03.2024 |
-
 
 ---
 
@@ -75,6 +75,8 @@ See Daily Results
 |----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
 | Setup: Dockerfile testing Docker Container | Test Setup docker comtainer that it can be created over a docker file               | ✅      | 20.03.2024             |
 | Document: Docker           | Document; What is Docker? Where is it used? How to setup on Linux and Windows                | ✅      |    20.03.2024        |
+| Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
+| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | ⚒️      |            |
 
 **Daily Goal:**<br>
 Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Dockerfile.
