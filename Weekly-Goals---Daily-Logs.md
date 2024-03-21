@@ -10,3 +10,18 @@
 
 ---
 
+# Weekly Score
+
+| Week | Task Completed | Task Scheduled | Hours |
+|------|:--------------:|----------------|------:|
+| 1    |        4       | 6              |     5 |
+| 2    |        3       | 3              |   1.5 |
+| 3    |        1       | 1              |     2 |
+| 4    | 1              | 4              | 1     |
+| 5    | 6              | 7              | 4     |
+
+---
+
+# Formula
+
+$$\text{Productivity Score} = \frac{\text{Number of Accomplished Tasks}}{\text{Maximum Achievable Tasks}} \times \frac{\text{Efficient Hours Utilized}}{\text{Total Available Hours}}
