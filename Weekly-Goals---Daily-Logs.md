@@ -10,6 +10,3 @@
 
 ---
 
-# Weekly Rating Calculation
-
-$$\text{Productivity Score} = \frac{\text{Number of Accomplished Tasks}}{\text{Maximum Achievable Tasks}} \times \frac{\text{Efficient Hours Utilized}}{\text{Total Available Hours}}
