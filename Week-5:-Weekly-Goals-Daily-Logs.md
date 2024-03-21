@@ -7,7 +7,7 @@
 | Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
 | Document: Docker                           | Document What is Docker? Where is it used? How to setup on Linux and Windows                 | ✅      | 20.03.2024 |
 | Research: Docker Networks                  | Research on how to utilize docker networks right (security aspects, creation, communication) | ✅      | 18.03.2024 |
-| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | ⚒️      |            |
+| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | ✅      |            21.03.2024 |
 | Setup: Docker Networks test                | Practical Docker Network setup                                                               | ✅      | 19.03.2024 |
 
 ---
@@ -89,6 +89,35 @@ Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Doc
 - Research: Captured in Wiki see here [📄Docker: Docker Volume](https://github.com/Campus-Castolo/m169/wiki/Docker%3A-Volumes/_edit)
 - Documentation: Captured in Wiki see here [📄Docker: Introduction](https://github.com/Campus-Castolo/m169/wiki/Docker:-Introduction)
 
+
+**Problems and Hiccups:**<br>
+Problem with creating own docker image, problem dockerfile with command on line 3 revised so that it works.
+
+**Resources:**<br>
+
+- [🎞️What is Dockerfile | How to create and build Dockerfile | Dockerfile Basic Commands by Automation Step by Step](https://www.youtube.com/watch?v=LQjaJINkQXY)
+- [📄Docker Documentation: Containerize and Application](https://docs.docker.com/get-started/02_our_app/)
+- [📄Creating a Dockerfile](https://www.pluralsight.com/cloud-guru/labs/aws/creating-a-dockerfile?utm_source=bing&utm_medium=paid-search&utm_campaign=upskilling-and-reskilling&utm_term=ssi-emea-bing-dynamic&utm_content=free-trial&msclkid=b857bd8bb89e146f2d59d8712c2eac41)
+- [📄Docker Documentation: Dockerfile](https://docs.docker.com/reference/dockerfile/)
+
+**Evidence of comprehension:**<br>
+See Daily Results
+
+---
+
+## Daily Log 21.03.2024
+
+**Activity:**<br>
+| Goal                                         | Description                                                                                  | Status | Date       |
+|----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
+| Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
+
+**Daily Goal:**<br>
+Research on how to utilize docker volumes right (creation, mounting/binding)
+
+**Daily Results**<br>
+
+- Research: Captured in Wiki see here [📄Docker: Docker Compose ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Dockerfile)
 
 **Problems and Hiccups:**<br>
 Problem with creating own docker image, problem dockerfile with command on line 3 revised so that it works.
