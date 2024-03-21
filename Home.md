@@ -5,7 +5,7 @@ All studying material related to in depth theory, for example: Terms, Strategys 
 All theory given by ICT-Berufsbildung concerning m169
 
 # [🪵 Weekly Logs](https://github.com/Campus-Castolo/m169/wiki/Weekly-Goals---Daily-Logs)
-Goals and daily logs of Week 1
+Goals and Daily Logs of each week
 
 # [🐳 Docker](https://github.com/Campus-Castolo/m169/wiki/Docker)
 Everything about docker; explanation for docker networks, docker volumes, etc.
