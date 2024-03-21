@@ -8,5 +8,8 @@
 
 # [Week 5](https://github.com/Campus-Castolo/m169/wiki/Week-5:-Weekly-Goals-Daily-Logs)
 
+---
 
+# Weekly Rating Calculation
 
+$$\text{Productivity Score} = \frac{\text{Number of Accomplished Tasks}}{\text{Maximum Achievable Tasks}} \times \frac{\text{Efficient Hours Utilized}}{\text{Total Available Hours}}
