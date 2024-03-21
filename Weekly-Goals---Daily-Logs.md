@@ -24,7 +24,14 @@
 
 # Formula
 
+```KaTeX
 $$\text{Productivity Score} = \frac{\text{Number of Accomplished Tasks}}{\text{Maximum Achievable Tasks}} \times \frac{\text{Efficient Hours Utilized}}{\text{Total Available Hours}}
+```
+
+**Formula:**
+
+_**Productivity Score**_ = (***number of Accomplished Tasks*** / ***Maximum Achievable Tasks***) ⨉ (***Efficient Hours*** / ***Total Hours***) ⨉ 100
 
 Max Hours is 8
+
 Max Tasks is 7
