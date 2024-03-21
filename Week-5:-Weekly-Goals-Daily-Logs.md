@@ -117,16 +117,14 @@ Research on how to utilize docker volumes right (creation, mounting/binding)
 
 **Daily Results**<br>
 
-- Research: Captured in Wiki see here [📄Docker: Docker Compose ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Dockerfile)
+- Research: Captured in Wiki see here [📄Docker: Docker Compose ](https://github.com/Campus-Castolo/m169/wiki/Docker:-Docker-Compose)
 
 **Problems and Hiccups:**<br>
-Problem with creating own docker image, problem dockerfile with command on line 3 revised so that it works.
+A little problem with YAML-file because made one to many indents, easy fix.
 
 **Resources:**<br>
 
 - [🎞️What is Dockerfile | How to create and build Dockerfile | Dockerfile Basic Commands by Automation Step by Step](https://www.youtube.com/watch?v=LQjaJINkQXY)
-- [📄Docker Documentation: Containerize and Application](https://docs.docker.com/get-started/02_our_app/)
-- [📄Creating a Dockerfile](https://www.pluralsight.com/cloud-guru/labs/aws/creating-a-dockerfile?utm_source=bing&utm_medium=paid-search&utm_campaign=upskilling-and-reskilling&utm_term=ssi-emea-bing-dynamic&utm_content=free-trial&msclkid=b857bd8bb89e146f2d59d8712c2eac41)
 - [📄Docker Documentation: Dockerfile](https://docs.docker.com/reference/dockerfile/)
 
 **Evidence of comprehension:**<br>
