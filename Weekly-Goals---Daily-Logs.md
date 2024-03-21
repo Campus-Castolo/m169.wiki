@@ -32,6 +32,6 @@ $$\text{Productivity Score} = \frac{\text{Number of Accomplished Tasks}}{\text{M
 
 _**Productivity Score**_ = (***number of Accomplished Tasks*** / ***Maximum Achievable Tasks***) ⨉ (***Efficient Hours*** / ***Total Hours***) ⨉ 100
 
-Max Hours is 8
+Max Hours is 7
 
 Max Tasks is 7
