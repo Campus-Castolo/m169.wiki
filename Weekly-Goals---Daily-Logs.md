@@ -26,13 +26,14 @@ We'll calculate the normalized score for each week and then assign the appropria
 ---
 
 # Formula
+To calculate the score for each week in the table, we can use the formula provided:
 
 * High: Normalized Score ≥ 90%
 * Medium: 70% ≤ Normalized Score < 90%
 * Low: Normalized Score < 70%
 
 ```KaTeX
-\[ \text{Score} = \left( \frac{4}{7} \right) \times \left( \frac{5}{7} \right) \times 100 = 57.14 \]
+\[ \text{Score} = \left( \frac{\text{Tasks Achieved}}{\text{Max Tasks}} \right) \times \left( \frac{\text{Total Hours}}{\text{Max Hours}} \right) \times 100 \]
 ```
 
 Score
