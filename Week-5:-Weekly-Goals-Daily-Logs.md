@@ -110,10 +110,10 @@ See Daily Results
 **Activity:**<br>
 | Goal                                         | Description                                                                                  | Status | Date       |
 |----------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
-| Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
+| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | ✅      |            21.03.2024 |
 
 **Daily Goal:**<br>
-Research on how to utilize docker volumes right (creation, mounting/binding)
+Research: Docker Compose, Research on how to utilize docker-compose right 
 
 **Daily Results**<br>
 
@@ -124,8 +124,8 @@ A little problem with YAML-file because made one to many indents, easy fix.
 
 **Resources:**<br>
 
-- [🎞️What is Dockerfile | How to create and build Dockerfile | Dockerfile Basic Commands by Automation Step by Step](https://www.youtube.com/watch?v=LQjaJINkQXY)
-- [📄Docker Documentation: Dockerfile](https://docs.docker.com/reference/dockerfile/)
+- [🎞️Docker Compose will BLOW your MIND!! (a tutorial) by Network Chuck](https://www.youtube.com/watch?v=DM65_JyGxCo)
+- [📄Docker Documentation: Docker Compose](https://docs.docker.com/get-started/08_using_compose/)
 
 **Evidence of comprehension:**<br>
 See Daily Results
