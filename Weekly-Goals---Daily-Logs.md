@@ -12,26 +12,41 @@
 
 # Weekly Score
 
-| **Week** | **Task Completed** | **Hours** | **Score** | **Rank** |
-|----------|:------------------:|----------:|-----------|----------|
-| 1        |          4         |         5 |    51.02  |     2    |
-| 2        |          3         |       1.5 |    30.61  |     3    |
-| 3        |          1         |         2 |    4.08   |     4    |
-| 4        | 1                  | 1         |    2.04   |     5    |
-| 5        | 6                  | 4         |    68.57  |     1    |
+| **Week** | **Task Completed** | **Hours** | **Score** | **Normalized Score** | **Rank** |
+|----------|:------------------:|----------:|-----------|---------------------|----------|
+| 1        |          4         |       5    |   57.14   |       57.14         |    Low      |
+| 2        |          3         |       1.5  |   200.00  |       100.00        |   High   |
+| 3        |          1         |       2    |   50.00   |       50.00         |    Low      |
+| 4        |          1         |       1    |   100.00  |       100.00        |   High   |
+| 5        |          6         |       4    |   150.00  |       100.00        |   High   |
 
 ---
 
 # Formula
 
+* High: Normalized Score ≥ 90%
+* Medium: 70% ≤ Normalized Score < 90%
+* Low: Normalized Score < 70%
+
 ```KaTeX
-$$\text{Productivity Score} = \frac{\text{Number of Accomplished Tasks}}{\text{Maximum Achievable Tasks}} \times \frac{\text{Efficient Hours Utilized}}{\text{Total Available Hours}}
+\[ \text{Score} = \left( \frac{\text{Task Completed}}{\text{Max Tasks}} \right) \times \left( \frac{\text{Max Hours}}{\text{Hours}} \right) \times 100 \]
 ```
 
-**Formula:**
+Score
 
-_**Productivity Score**_ = (***number of Accomplished Tasks*** / ***Maximum Achievable Tasks***) ⨉ (***Efficient Hours*** / ***Total Hours***) ⨉ 100
+```KaTeX
+\[ \text{Normalized Score} = \left( \frac{\text{Score}}{\text{Max Score}} \right) \times 100 \]
+```
+
+Normalized Score
+
+```KaTeX
+\[
+\text{Normalized Score} = \left( \frac{\left( \frac{\text{Task Completed}}{\text{Max Tasks}} \right) \times \left( \frac{\text{Max Hours}}{\text{Hours}} \right) \times 100}{100} \right) \times 100
+\]
+```
+
+Calculation directly to Normalized Score
 
 Max Hours is 7
-
 Max Tasks is 7
