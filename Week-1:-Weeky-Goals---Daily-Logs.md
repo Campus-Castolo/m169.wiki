@@ -78,4 +78,9 @@ No I Have not, I will document the following goals next week:
 |     Theory: Difference Sync and Async                          |     Define Async and Sync so that in the end I can teach and explain to   someone what Async and Sync is and how they differ from eachother    |     🏗️         |                    |
 |     Theory: What is the basic container enviornment            |     Can define how the basic container environment looks like                                                                                  |     🏗️         |                    |
 
+---
 
+## Weekly efficiency:
+
+To see the weekly efficiency see here
+[💯 Weekly efficiency](https://github.com/Campus-Castolo/m169/wiki/Weekly-Goals---Daily-Logs#weekly-score)
