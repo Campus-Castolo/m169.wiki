@@ -2,7 +2,7 @@
 
 | Goal                                       | Description                                                                                  | Status | Date       |
 |--------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
-| Setup: Initial Docker Enviornment          | Setup the initial docker enviornment and see if everything works.                            | 🏗️      |            |
+| Setup: Initial Docker Enviornment          | Setup the initial docker enviornment and see if everything works.                            | 🛠️      |            |
 | Setup: Dockerfile testing Docker Container | Test Setup docker comtainer that it can be created over a docker file                        | ✅      | 20.03.2024 |
 | Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
 | Document: Docker                           | Document What is Docker? Where is it used? How to setup on Linux and Windows                 | ✅      | 20.03.2024 |
@@ -78,7 +78,7 @@ See Daily Results
 | Setup: Dockerfile testing Docker Container | Test Setup docker comtainer that it can be created over a docker file               | ✅      | 20.03.2024             |
 | Document: Docker           | Document; What is Docker? Where is it used? How to setup on Linux and Windows                | ✅      |    20.03.2024        |
 | Research: Docker Volumes                   | Research on how to utilize docker volumes right (creation, mounting/binding)                 | ✅      | 20.03.2024 |
-| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | ⚒️      |            |
+| Research: Docker Compose                   | Research on how to utilize docker-compose right                                              | 🛠️      |            |
 
 **Daily Goal:**<br>
 Setup: Dockerfile initial Docker Enviornment; Deploying a environment over a Dockerfile.
@@ -129,3 +129,14 @@ A little problem with YAML-file because made one to many indents, easy fix.
 
 **Evidence of comprehension:**<br>
 See Daily Results
+
+---
+
+## Weekly Recap
+
+**Have I achieved my weekly goals?**<br>
+No I Have not; reason is that the below listed goal is a goal high in volume:
+
+|     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
+|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------|
+| Setup: Initial Docker Enviornment          | Setup the initial docker enviornment and see if everything works.                            | 🛠️      |            |
