@@ -146,4 +146,4 @@ No I Have not; reason is that the below listed goal is a goal high in volume:
 ## Weekly efficiency:
 
 To see the weekly efficiency see here
-[💯 Weekly efficiency]()
+[💯 Weekly efficiency](https://github.com/Campus-Castolo/m169/wiki/Weekly-Goals---Daily-Logs#weekly-score)
