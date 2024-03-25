@@ -39,3 +39,10 @@ See Daily Results
 
 **Have I reached my goals:**<br>
 No I haven't since I was busy with a project at work. SDWAN
+
+---
+
+## Weekly efficiency:
+
+To see the weekly efficiency see here
+[💯 Weekly efficiency](https://github.com/Campus-Castolo/m169/wiki/Weekly-Goals---Daily-Logs#weekly-score)
