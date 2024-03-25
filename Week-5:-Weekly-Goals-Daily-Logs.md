@@ -140,3 +140,10 @@ No I Have not; reason is that the below listed goal is a goal high in volume:
 |     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
 |----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------|
 | Setup: Initial Docker Enviornment          | Setup the initial docker enviornment and see if everything works.                            | 🛠️      |            |
+
+---
+
+## Weekly efficiency:
+
+To see the weekly efficiency see here
+[💯 Weekly efficiency]()
