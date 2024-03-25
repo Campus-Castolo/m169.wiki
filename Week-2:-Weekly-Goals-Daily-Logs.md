@@ -64,3 +64,10 @@ See Daily Results
 **Have I reached my goals:**
 
 Yes, I have reached all my goals for this week
+
+---
+
+## Weekly efficiency:
+
+To see the weekly efficiency see here
+[💯 Weekly efficiency](https://github.com/Campus-Castolo/m169/wiki/Weekly-Goals---Daily-Logs#weekly-score)
