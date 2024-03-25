@@ -1,4 +1,4 @@
-# Week 1: Weeky Goals / Daily Logs
+# Week 1: Weekly Goals / Daily Logs
 
 ## Weekly goal
 |     Goal                                                       |     Description                                                                                                                                |     Status    |     Date           |
