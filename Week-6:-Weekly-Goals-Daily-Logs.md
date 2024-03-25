@@ -25,6 +25,8 @@ ongoing
 
 **Resources:**<br>
 
+- [📄Docker documentation: Containerize own applicaton](https://docs.docker.com/get-started/02_our_app/)
+- [📄Docker documentation: Dockerfile](https://docs.docker.com/reference/dockerfile/)
 
 **Evidence of comprehension:**<br>
 have none ongoing process
