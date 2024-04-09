@@ -8,6 +8,12 @@
 
 # [Week 5](https://github.com/Campus-Castolo/m169/wiki/Week-5:-Weekly-Goals-Daily-Logs)
 
+# [Week 6]()
+
+# [Week 7]()
+
+# [Week 8]()
+
 ---
 
 # Weekly Score
