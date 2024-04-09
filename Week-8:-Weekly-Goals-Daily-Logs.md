@@ -28,8 +28,8 @@ No Problems or Hiccups all went smoothly.
 
 **Resources:**<br>
 
-Docker Hub, StackOverflow, Reddit and Modulbaukasten
-
+- [📄Docker documentation: Containerize own applicaton](https://docs.docker.com/get-started/02_our_app/)
+- [📄Documentation](https://rest-apis-flask.teclado.com/docs/deploy_to_render/docker_with_gunicorn/)
 
 **Evidence of comprehension:**<br>
 See Daily Results
