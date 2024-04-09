@@ -32,3 +32,6 @@ ongoing
 
 **Evidence of comprehension:**<br>
 have none ongoing process
+
+## Daily Log 26.03.2024
+
