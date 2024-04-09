@@ -8,11 +8,11 @@
 
 # [Week 5](https://github.com/Campus-Castolo/m169/wiki/Week-5:-Weekly-Goals-Daily-Logs)
 
-# [Week 6]()
+# [Week 6](https://github.com/Campus-Castolo/m169/wiki/Week-6:-Weekly-Goals-Daily-Logs)
 
-# [Week 7]()
+# [Week 7](https://github.com/Campus-Castolo/m169/wiki/Week-7:-Weekly-Goals-Daily-Logs)
 
-# [Week 8]()
+# [Week 8](https://github.com/Campus-Castolo/m169/wiki/Week-8:-Weekly-Goals-Daily-Logs)
 
 ---
 
