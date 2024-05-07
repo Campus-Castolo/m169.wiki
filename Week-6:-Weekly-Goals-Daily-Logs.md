@@ -4,9 +4,9 @@
 
 | Goal                                           | Description                                                                                             | Status | Date |
 |------------------------------------------------|---------------------------------------------------------------------------------------------------------|--------|------|
-| Setup: Initial Docker Enviornment              | Setup the initial docker enviornment and see if everything works.                                       | ✅      |  25.03.2024    |
-| Testing: Installing Standalone Gunicorn-Server | Testing and Installing a standalone Gunicorn-Server to serve a "hello-world" flask app                  | ✅      |  25.03.2024    |
-| Engineering: Making dockerfile                 | Write down configuration steps and compile them to make own gunicorn image to make own dockerfile/image | ✅      |  25.03.2024    |
+| Setup: Initial Docker Enviornment              | Setup the initial docker enviornment and see if everything works.                                       | 🛠️      |  25.03.2024    |
+| Testing: Installing Standalone Gunicorn-Server | Testing and Installing a standalone Gunicorn-Server to serve a "hello-world" flask app                  | 🛠️      |  25.03.2024    |
+| Engineering: Making dockerfile                 | Write down configuration steps and compile them to make own gunicorn image to make own dockerfile/image | 🛠️      |  25.03.2024    |
 
 ## Daily Log 25.03.2024
 
@@ -14,9 +14,9 @@
 
 | Goal                                           | Description                                                                                             | Status | Date |
 |------------------------------------------------|---------------------------------------------------------------------------------------------------------|--------|------|
-| Setup: Initial Docker Enviornment              | Setup the initial docker enviornment and see if everything works.                                       | ✅      |  25.03.2024    |
-| Testing: Installing Standalone Gunicorn-Server | Testing and Installing a standalone Gunicorn-Server to serve a "hello-world" flask app                  | ✅      |  25.03.2024    |
-| Engineering: Making dockerfile                 | Write down configuration steps and compile them to make own gunicorn image to make own dockerfile/image | ✅      |  25.03.2024    |
+| Setup: Initial Docker Enviornment              | Setup the initial docker enviornment and see if everything works.                                       | 🛠️      |  25.03.2024    |
+| Testing: Installing Standalone Gunicorn-Server | Testing and Installing a standalone Gunicorn-Server to serve a "hello-world" flask app                  | 🛠️      |  25.03.2024    |
+| Engineering: Making dockerfile                 | Write down configuration steps and compile them to make own gunicorn image to make own dockerfile/image | 🛠️     |  25.03.2024    |
 
 **Daily Goal:**<br>
 Work at this goal
