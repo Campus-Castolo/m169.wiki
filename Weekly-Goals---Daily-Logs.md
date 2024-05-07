@@ -27,6 +27,11 @@ We'll calculate the normalized score for each week and then assign the appropria
 | 3        |          1         |         2 |   14.29   |       20.41          |   Low    |
 | 4        |          1         |         1 |    7.14   |       10.20          |   Low    |
 | 5        |          6         |         4 |   85.71   |      122.44          |   High   |
+| 6        |         1.5         |         2  |   6.12    |       8.74           |   Low    |
+| 7        |          0          |         0  |   0       |       0              |   Low    |
+| 8        |          5          |         5  |   51.02   |       72.86          |  Medium  |
+| 9        |          3          |         7  |   42.86   |       61.23          |   Low    |
+| 10       |          7          |         7  |   100     |      142.86          |   High   |
 
 
 ---
