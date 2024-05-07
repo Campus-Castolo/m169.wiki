@@ -4,8 +4,8 @@
 | Setup: Initial Docker Enviornment              | Setup the initial docker enviornment and see if everything works w.o. nginx proxy manager                                             | ✅      | 08.04.2024 |
 | Testing: Installing Standalone Gunicorn-Server | Testing and Installing a standalone Gunicorn-Server to serve a "hello-world" flask app                                                | ✅      | 08.04.2024 |
 | Engineering: Making dockerfile                 | Write down configuration steps and compile them to make own gunicorn image to make own dockerfile/image                               | ✅      | 08.04.2024 |
-| Engineering: Making Docker Compose File        | Making docker compose file so that it automatically runs and generates the whole docker environment including the nginx-reverse proxy | 🛠️      | 09.04.2024 |
-| Documentation: Making new documentaiton        | Making a new document with the revised docker environment and functionality                                                           | 🛠️      | 09.04.2024 |
+| Engineering: Making Docker Compose File        | Making docker compose file so that it automatically runs and generates the whole docker environment including the nginx-reverse proxy | ✅      | 09.04.2024 |
+| Documentation: Making new documentaiton        | Making a new document with the revised docker environment and functionality                                                           | ✅      | 09.04.2024 |
 
 ## Daily Log 08.04.2024
 
