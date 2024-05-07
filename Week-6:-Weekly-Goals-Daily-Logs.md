@@ -12,9 +12,11 @@
 
 **Activity:**<br>
 
-| Goal                                       | Description                                                                                  | Status | Date       |
-|--------------------------------------------|----------------------------------------------------------------------------------------------|--------|------------|
-| Setup: Initial Docker Enviornment          | Setup the initial docker enviornment and see if everything works.                            | 🛠️     |            |
+| Goal                                           | Description                                                                                             | Status | Date |
+|------------------------------------------------|---------------------------------------------------------------------------------------------------------|--------|------|
+| Setup: Initial Docker Enviornment              | Setup the initial docker enviornment and see if everything works.                                       | ✅      |      |
+| Testing: Installing Standalone Gunicorn-Server | Testing and Installing a standalone Gunicorn-Server to serve a "hello-world" flask app                  | ✅      |      |
+| Engineering: Making dockerfile                 | Write down configuration steps and compile them to make own gunicorn image to make own dockerfile/image | ✅      |      |
 
 **Daily Goal:**<br>
 Work at this goal
@@ -31,7 +33,6 @@ ongoing
 - [📄Docker documentation: Dockerfile](https://docs.docker.com/reference/dockerfile/)
 
 **Evidence of comprehension:**<br>
-have none ongoing process
 
 ## Daily Log 26.03.2024
 
