@@ -16,7 +16,7 @@
 
 # [week 9](https://github.com/Campus-Castolo/m169/wiki/Week-9:-Weekly-Goals-Daily-Logs)
 
-# [week 10](
+# [week 10](https://github.com/Campus-Castolo/m169/wiki/Week-10:-Weekly-Goals-Daily-Logs)
 
 ---
 
@@ -36,7 +36,6 @@ We'll calculate the normalized score for each week and then assign the appropria
 | 8        |          5          |         5  |   51.02   |       72.86          |  Medium  |
 | 9        |          3          |         7  |   42.86   |       61.23          |   Low    |
 | 10       |          7          |         7  |   100     |      142.86          |   High   |
-
 
 ---
 
